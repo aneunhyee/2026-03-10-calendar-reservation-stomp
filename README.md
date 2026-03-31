@@ -52,6 +52,12 @@
 - **클라이언트**
   - 서버 데이터 저장 시 `"yyyy-MM-dd"`로 변환 후 배열에 담고, 캘린더 클릭 이벤트의 Date 객체도 동일 포맷으로 변환해 `includes()` 비교
 
+**추가**
+-**Jackson의 @JSONFORMAT 동작흐름**
+		String dateStr = "2026-03-31 15:47:40";
+		DateTimeFormatter dtt = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
+		LocalDateTime ldt = LocalDateTime.parse(dateStr, dtt);
+
 ---
 
 ### 중복예약방지로직 변경
